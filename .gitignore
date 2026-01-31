@@ -1,0 +1,18 @@
+# Binaries
+*.exe
+*.dll
+*.pyd
+
+# Python build
+__pycache__/
+build/
+dist/
+*.spec
+
+# OpenCV
+opencv/
+cv2/
+
+# Editor / temp files
+*~
+.~lock.*
